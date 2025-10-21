@@ -1,0 +1,76 @@
+/* src/components/Menu.module.css */
+
+/* Contenedor principal para la lista del menú */
+.menuList {
+  list-style-type: none; /* Quita los puntos de la lista */
+  padding: 0;
+  display: grid; /* Usamos CSS Grid para un diseño moderno */
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Columnas responsivas */
+  gap: 2rem; /* Espacio entre las tarjetas */
+}
+
+/* Estilo para cada "tarjeta" de platillo */
+.menuItem {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra sutil */
+  padding: 1.5rem;
+  transition: transform 0.2s ease-in-out; /* Animación suave */
+  border-left: 5px solid #e44d26; /* Un acento de color */
+}
+
+.menuItem:hover {
+  transform: translateY(-5px); /* Se levanta un poco al pasar el mouse */
+}
+
+/* Estilo para el nombre del platillo */
+.itemName {
+  margin-top: 0;
+  color: #333;
+  font-size: 1.5rem;
+}
+
+/* Estilo para la descripción */
+.itemDescription {
+  color: #666;
+  font-size: 1rem;
+  line-height: 1.5; /* Espaciado de línea para mejor lectura */
+}
+
+/* Estilo para el precio */
+.itemPrice {
+  color: #e44d26;
+  font-weight: bold;
+  font-size: 1.2rem;
+  text-align: right; /* Alineado a la derecha */
+  margin-top: 1rem;
+}
+
+.itemActions {
+  display: flex;
+  justify-content: flex-end; /* Alinea los botones a la derecha */
+  gap: 0.5rem; /* Espacio entre botones */
+  margin-top: 1rem;
+}
+
+.actionButton {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.actionButton:hover {
+  opacity: 0.8;
+}
+
+.editButton {
+  background-color: #007bff; /* Azul */
+}
+
+.deleteButton {
+  background-color: #dc3545; /* Rojo */
+}
